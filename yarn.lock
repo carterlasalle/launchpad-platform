@@ -743,7 +743,7 @@ __metadata:
     "@launchpad/provider-secrets": "workspace:*"
     "@launchpad/provider-vercel": "workspace:*"
     "@launchpad/workflows": "workspace:*"
-    hono: "npm:4.13.9"
+    hono: "npm:4.13.26"
     jose: "npm:6.2.12"
     typescript: "npm:5.8.3"
     vitest: "npm:4.1.11"
@@ -1819,10 +1819,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"hono@npm:4.13.9":
-  version: 4.13.9
-  resolution: "hono@npm:4.13.9"
-  checksum: 10c0/aa3b03f536082a7eba57b254a4d597ae0f7a033dcb8b7a2be30f73db37fcf72320079a8ae1452845b5ff4bb82b794dae3c983bd660506ae9852da1bcb619ca7a
+"hono@npm:4.13.26":
+  version: 4.13.26
+  resolution: "hono@npm:4.13.26"
+  checksum: 10c0/e9487f67d6d6f38561399ada36e804f6d35855f59adbf8aebe0621834da9769768959fbcbc2b948427e07647d3f0cc5d1eb62be173c7b6ff687bc295721f007d
   languageName: node
   linkType: hard
 
@@ -1938,7 +1938,7 @@ __metadata:
     ajv: "npm:8.20.0"
     ajv-formats: "npm:3.0.1"
     eslint: "npm:10.11.0"
-    hono: "npm:4.13.9"
+    hono: "npm:4.13.26"
     jose: "npm:6.2.12"
     typescript: "npm:5.8.3"
     vitest: "npm:4.1.11"
